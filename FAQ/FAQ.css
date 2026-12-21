@@ -1,0 +1,43 @@
+.outer-box{
+border:1px solid grey;
+margin: 300px;
+padding:20px;
+font-size: 20px;
+}
+.main{
+text-align: center;
+
+}
+.section{
+    padding-top: 100px;
+}
+a{
+    text-decoration: none;
+}
+h6{
+    font-size: 24px;
+}
+
+@media screen and (max-width: 480px){
+.outer-box{
+    width:5%;
+    padding:100px;
+}
+}
+
+@media screen and (max-width: 768px) {
+  .outer-box{
+    width:25%;
+    padding:10px;
+  }
+}
+
+/* Laptops */
+@media screen and (max-width: 1024px) {
+  /* Laptop styles */
+}
+
+/* Desktop */
+@media screen and (min-width: 1280px) {
+  /* Desktop styles */
+}
