@@ -1,0 +1,133 @@
+.container{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.header{
+    text-align: center;
+    padding: 25px;
+}
+.header h1{
+    font-size:xx-large;
+    font-weight: bolder;
+}
+.header p{
+    padding-top: 20px;
+    font-weight: 10;
+}
+
+.content-1{
+    display:flex;
+    padding-left:60px;
+    padding-bottom: 30px;
+}
+.image-1{
+    width:270px;
+    height:150px;
+    border:1px light lightslategray;
+    background-image: url('./box1.png');
+    border-radius: 10px;
+    
+}
+
+.main-1{
+    display:flex;
+    flex-direction: column;
+    padding:45px;
+}
+.letters-1 h6{
+    font-size:medium;
+    
+    font-weight: bolder;
+}
+
+.content-2{
+    display:flex;
+    padding-left:60px;
+    padding-bottom: 30px;
+}
+.image-2{
+       width:250px;
+    height:150px;
+    border:1px light lightslategray;
+    background-image: url('./box2.png');
+    border-radius: 10px;
+}
+
+.main-2{
+    display:flex;
+    flex-direction: column;
+    padding:45px;
+}
+.letters-2 h6{
+    
+    font-size:medium;
+    font-weight: bolder;
+}
+.content-3{
+    display:flex;
+    padding-left:60px;
+    padding-bottom: 30px;
+}
+.image-3{
+       width:312px;
+    height:150px;
+    border:1px light lightslategray;
+    background-image: url('./box3.png');
+    border-radius: 10px;
+}
+
+.main-3{
+    display:flex;
+    flex-direction: column;
+    padding:45px;
+}
+.letters-3 h6{
+    font-size:medium;
+    
+    font-weight: bolder;
+}
+.date-1 p{
+color:darkgrey;
+}
+.date-2 p{
+color:darkgrey;
+}
+.date-3 p{
+color:darkgrey;
+}
+
+
+//*.container{
+    width:700px;
+    margin-left: auto;
+    margin-right:auto;
+}
+.main{
+    display:flex;
+    flex-direction: row;
+}
+.box-1{
+    width:200px;
+    height:150px;
+    border:1px light lightslategray;
+    background-image: url('./box1.png');
+    border-radius: 10px;
+    
+    display:flex;
+    flex-direction: row;
+}
+.box-2{
+    width:200px;
+    height:150px;
+    border:1px light lightslategray;
+    background-image: url('./box2.png');
+    border-radius: 10px;
+}
+.box-3{
+    width:200px;
+    height:150px;
+    border:1px light lightslategray;
+    background-image: url('./box3.png');
+    border-radius: 10px;
+}
